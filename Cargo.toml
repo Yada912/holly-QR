@@ -1,0 +1,47 @@
+[package]
+name = "holly-qr"
+version = "0.2.0"
+edition = "2021"
+license-file = "LICENSE"
+description = "Research toolkit: how far can a QR code stop looking like a QR code and still scan?"
+repository = "https://github.com/Yada912/holly-QR"
+default-run = "holly-qr"
+
+[lib]
+name = "hqr"
+path = "src/lib.rs"
+
+[[bin]]
+name = "holly-qr"
+path = "src/main.rs"
+
+[features]
+default = ["zxing"]
+# zxing-cpp (C++, statically linked) is the strongest open-source decoder; on by default.
+zxing = ["dep:zxing-cpp"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp"] }
+rqrr = "0.11"
+rxing = { version = "0.9", default-features = false, features = ["decoders", "qrcode", "encoding_rs"] }
+zxing-cpp = { version = "0.5", features = ["bundled"], optional = true }
+rayon = "1"
+base64 = "0.22"
+anyhow = "1"
+
+[dev-dependencies]
+qrcodegen = "1.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 3

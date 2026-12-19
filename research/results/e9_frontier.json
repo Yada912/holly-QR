@@ -1,0 +1,1190 @@
+[
+ {
+  "image": "astronaut",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.12656250596046448,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.25312501192092896,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.44999998807907104,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.2601562440395355,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.16875000298023224,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.25312501192092896,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.30351561307907104,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/astronaut.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.2601562440395355,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/astronaut.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.6499999761581421,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.800000011920929,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.25,
+     "clean-6px": 0.75,
+     "light": 0.75,
+     "noise-jpeg": 0.75,
+     "tilt": 0.75
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1695,
+    "ecc": "H",
+    "mask": 1,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.6131198347107438,
+     "agree_weighted": 0.7056957118460299,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 32,
+   "visual": {
+    "binarity": 0.24576276540756226,
+    "changed_area": 0.23833240568637848,
+    "mean_delta_e": 6.132729530334473,
+    "module_contrast": 0.32794803380966187,
+    "p95_delta_e": 38.84730911254883,
+    "ssim": 0.5647092461585999
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.8333333333333334,
+   "rqrr": 0.0,
+   "zbar": 0.16666666666666666,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ },
+ {
+  "image": "coffee",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.12656250596046448,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.25312501192092896,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.44999998807907104,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.22031249105930328,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.16875000298023224,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.25312501192092896,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.25703126192092896,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/coffee.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.22031249105930328,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/coffee.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.550000011920929,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.4000000059604645,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.25,
+     "clean-6px": 0.75,
+     "light": 0.75,
+     "noise-jpeg": 0.5,
+     "tilt": 0.5
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1815,
+    "ecc": "H",
+    "mask": 5,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.6167355371900827,
+     "agree_weighted": 0.7227641992833503,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 32,
+   "visual": {
+    "binarity": 0.29520395398139954,
+    "changed_area": 0.2688520848751068,
+    "mean_delta_e": 7.221895217895508,
+    "module_contrast": 0.31270211935043335,
+    "p95_delta_e": 38.401397705078125,
+    "ssim": 0.5184303522109985
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.3333333333333333,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ },
+ {
+  "image": "chelsea",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.08437500149011612,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.16875000298023224,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.44999998807907104,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.1640625,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.11250000447034836,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.16875000298023224,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.19140625,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/chelsea.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.1640625,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/chelsea.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.6000000238418579,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.6000000238418579,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.25,
+     "clean-6px": 0.75,
+     "light": 0.5,
+     "noise-jpeg": 0.75,
+     "tilt": 0.75
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1845,
+    "ecc": "H",
+    "mask": 1,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.6074380165289256,
+     "agree_weighted": 0.7196245824618926,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 32,
+   "visual": {
+    "binarity": 0.02786165475845337,
+    "changed_area": 0.2595648765563965,
+    "mean_delta_e": 3.7946906089782715,
+    "module_contrast": 0.1878572255373001,
+    "p95_delta_e": 21.085132598876953,
+    "ssim": 0.6132173538208008
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.3333333333333333,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ },
+ {
+  "image": "rocket",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.05625000223517418,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.11250000447034836,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.44999998807907104,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.13359375298023224,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.07500000298023224,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.11250000447034836,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.15585938096046448,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/rocket.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.13359375298023224,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/rocket.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.5,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.20000000298023224,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.5,
+     "clean-6px": 0.75,
+     "light": 0.5,
+     "noise-jpeg": 0.25,
+     "tilt": 0.5
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1884,
+    "ecc": "H",
+    "mask": 7,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.6203512396694215,
+     "agree_weighted": 0.7007440427116615,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 60,
+   "visual": {
+    "binarity": 0.040414296090602875,
+    "changed_area": 0.24953144788742065,
+    "mean_delta_e": 3.3221194744110107,
+    "module_contrast": 0.16555550694465637,
+    "p95_delta_e": 18.70342254638672,
+    "ssim": 0.5379783511161804
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.16666666666666666,
+   "rqrr": 0.0,
+   "zbar": 0.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ },
+ {
+  "image": "camera",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.1054687574505806,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.2109375149011612,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.6000000238418579,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.14531250298023224,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.140625,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.2109375149011612,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.16953125596046448,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/camera.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.14531250298023224,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/camera.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.6000000238418579,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.6000000238418579,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.25,
+     "clean-6px": 0.75,
+     "light": 0.5,
+     "noise-jpeg": 0.75,
+     "tilt": 0.75
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1627,
+    "ecc": "H",
+    "mask": 0,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.6074380165289256,
+     "agree_weighted": 0.7080247588206486,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 18,
+   "visual": {
+    "binarity": 0.26689690351486206,
+    "changed_area": 0.29952508211135864,
+    "mean_delta_e": 4.523931980133057,
+    "module_contrast": 0.2881261110305786,
+    "p95_delta_e": 24.112159729003906,
+    "ssim": 0.5750516653060913
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ },
+ {
+  "image": "immunohistochemistry",
+  "opt": {
+   "config": {
+    "alignment": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.1054687574505806,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.2109375149011612,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "brightness": 0.0,
+    "contrast": 1.0,
+    "dark": "#000000",
+    "data": {
+     "color": "keep",
+     "core": 0.44999998807907104,
+     "enabled": true,
+     "feather": 0.07999999821186066,
+     "margin": 0.18281249701976776,
+     "shape": "circle"
+    },
+    "ecc": "H",
+    "error_budget": 0.0,
+    "fill": "per_pixel",
+    "finder": {
+     "color": "keep",
+     "draw_light": true,
+     "geometry": "rings",
+     "margin": 0.140625,
+     "module": {
+      "color": "keep",
+      "core": 0.6000000238418579,
+      "enabled": true,
+      "feather": 0.05000000074505806,
+      "margin": 0.2109375149011612,
+      "shape": "square"
+     },
+     "shape": "circle"
+    },
+    "fit": "cover",
+    "format": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.21328124403953552,
+     "shape": "circle"
+    },
+    "image": "/home/user/holly-QR/research/work/img/immunohistochemistry.png",
+    "invert": false,
+    "light": "#ffffff",
+    "luma": "bt601",
+    "mask": null,
+    "max_version": 40,
+    "min_version": 8,
+    "mirror": false,
+    "mode": "auto",
+    "module_px": 12,
+    "qart": true,
+    "quiet": "image",
+    "quiet_lighten": 0.0,
+    "quiet_zone": 4,
+    "text": "https://github.com/Yada912/holly-QR",
+    "threshold_passes": 2,
+    "threshold_window": 5.0,
+    "timing": {
+     "color": "keep",
+     "core": 0.33000001311302185,
+     "enabled": true,
+     "feather": 0.05000000074505806,
+     "margin": 0.18281249701976776,
+     "shape": "circle"
+    },
+    "transparent": false
+   },
+   "files": [
+    "/home/user/holly-QR/research/work/opt/immunohistochemistry.png"
+   ],
+   "met_goal": true,
+   "scan": {
+    "pass_rate": 0.550000011920929,
+    "per_decoder": {
+     "rqrr": 0.0,
+     "rxing": 0.4000000059604645,
+     "wechat": 1.0,
+     "zxing-cpp": 0.800000011920929
+    },
+    "per_scenario": {
+     "blur-5px": 0.25,
+     "clean-6px": 0.75,
+     "light": 0.5,
+     "noise-jpeg": 0.5,
+     "tilt": 0.75
+    }
+   },
+   "symbol": {
+    "corrected_modules": 1883,
+    "ecc": "H",
+    "mask": 0,
+    "module_px": 12,
+    "modules": 49,
+    "qart": {
+     "agree_fraction": 0.5981404958677686,
+     "agree_weighted": 0.7008716551864757,
+     "constrained_modules": 392,
+     "data_modules": 1936,
+     "free_bits": 392
+    },
+    "quiet_zone": 4,
+    "sacrificed_codewords": 0,
+    "version": 8,
+    "width_px": 684
+   },
+   "trials": 32,
+   "visual": {
+    "binarity": 0.1102694496512413,
+    "changed_area": 0.25438475608825684,
+    "mean_delta_e": 4.003799915313721,
+    "module_contrast": 0.23689433932304382,
+    "p95_delta_e": 23.538854598999023,
+    "ssim": 0.640120804309845
+   }
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.3333333333333333,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur-5px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  }
+ }
+]

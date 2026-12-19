@@ -51,8 +51,9 @@ pub fn scenarios_from(p: &Value) -> Result<Vec<Scenario>> {
         Some(Value::String(x)) if x == "standard" => degrade::standard(),
         Some(Value::String(x)) if x == "harsh" => degrade::harsh(),
         Some(Value::String(x)) if x == "clean" => vec![degrade::standard().remove(0)],
+        Some(Value::String(x)) if x == "near" => degrade::near(),
         Some(v @ Value::Array(_)) => serde_json::from_value(v.clone())?,
-        Some(x) => bail!("scenarios must be 'standard', 'harsh', 'clean' or a list, got {x}"),
+        Some(x) => bail!("scenarios must be 'standard', 'near', 'harsh', 'clean' or a list, got {x}"),
     })
 }
 
@@ -88,7 +89,7 @@ pub fn generate(p: &Value) -> Result<Output> {
     let files = write_outputs(&r, &cfg, s(p, "out"), p.get("svg").and_then(|v| v.as_bool()).unwrap_or(false))?;
     let mut j = json!({ "symbol": r.report(), "visual": visual(&r), "files": files });
     if p.get("verify").and_then(|v| v.as_bool()).unwrap_or(true) {
-        let eo = EvalOpts { decoders: Decoder::all(), scenarios: scenarios_from(p)?, luma: cfg.luma, backdrop: cfg.light };
+        let eo = EvalOpts { external: vec![], decoders: Decoder::all(), scenarios: scenarios_from(p)?, luma: cfg.luma, backdrop: cfg.light };
         let sc = evaluate(&r.image, r.module_px as f32, &cfg.text, &eo);
         j["scan"] = json!({ "pass_rate": sc.pass_rate, "per_decoder": sc.per_decoder, "per_scenario": sc.per_scenario });
     }
@@ -150,7 +151,7 @@ pub fn evaluate_api(p: &Value) -> Result<Output> {
         }
     };
     let bg = crate::config::Rgb::parse(s(p, "backdrop").unwrap_or("#ffffff")).unwrap_or(crate::config::Rgb(255, 255, 255));
-    let eo = EvalOpts { decoders: Decoder::all(), scenarios: scenarios_from(p)?, luma: crate::config::LumaModel::Bt601, backdrop: bg };
+    let eo = EvalOpts { external: vec![], decoders: Decoder::all(), scenarios: scenarios_from(p)?, luma: crate::config::LumaModel::Bt601, backdrop: bg };
     let sc = evaluate(&img, mpx, text, &eo);
     Ok(Output { json: serde_json::to_value(sc)?, png: None })
 }

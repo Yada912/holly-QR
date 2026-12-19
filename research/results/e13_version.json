@@ -1,0 +1,128 @@
+[
+ {
+  "version": 5,
+  "visual": {
+   "binarity": 0.3063686490058899,
+   "changed_area": 0.27902063727378845,
+   "mean_delta_e": 8.289656639099121,
+   "module_contrast": 0.28825056552886963,
+   "p95_delta_e": 43.46675491333008,
+   "ssim": 0.6214287877082825
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.8333333333333334,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "met": true
+ },
+ {
+  "version": 7,
+  "visual": {
+   "binarity": 0.27966994047164917,
+   "changed_area": 0.3504207730293274,
+   "mean_delta_e": 7.994410514831543,
+   "module_contrast": 0.27836179733276367,
+   "p95_delta_e": 36.99757766723633,
+   "ssim": 0.5231780409812927
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "met": true
+ },
+ {
+  "version": 10,
+  "visual": {
+   "binarity": 0.2901533842086792,
+   "changed_area": 0.24858075380325317,
+   "mean_delta_e": 6.302315711975098,
+   "module_contrast": 0.31430476903915405,
+   "p95_delta_e": 35.74103546142578,
+   "ssim": 0.522287130355835
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 1.0,
+   "rqrr": 0.0,
+   "zbar": 0.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "met": true
+ },
+ {
+  "version": 14,
+  "visual": {
+   "binarity": 0.33438974618911743,
+   "changed_area": 0.28845658898353577,
+   "mean_delta_e": 9.453496932983398,
+   "module_contrast": 0.34251925349235535,
+   "p95_delta_e": 63.875160217285156,
+   "ssim": 0.41543933749198914
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 0.6666666666666666,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "met": true
+ },
+ {
+  "version": 18,
+  "visual": {
+   "binarity": 0.3662199378013611,
+   "changed_area": 0.3796001076698303,
+   "mean_delta_e": 13.672727584838867,
+   "module_contrast": 0.3694145679473877,
+   "p95_delta_e": 69.22761535644531,
+   "ssim": 0.2811424732208252
+  },
+  "rate": {
+   "zxing-cpp": 0.8333333333333334,
+   "rxing": 1.0,
+   "rqrr": 0.0,
+   "zbar": 0.6666666666666666,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.8333333333333334
+  },
+  "met": false
+ },
+ {
+  "version": 24,
+  "visual": {
+   "binarity": 0.3234178125858307,
+   "changed_area": 0.14945267140865326,
+   "mean_delta_e": 7.1964497566223145,
+   "module_contrast": 0.367936372756958,
+   "p95_delta_e": 58.11745071411133,
+   "ssim": 0.381519615650177
+  },
+  "rate": {
+   "zxing-cpp": 1.0,
+   "rxing": 1.0,
+   "rqrr": 0.0,
+   "zbar": 0.3333333333333333,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.8333333333333334
+  },
+  "met": false
+ }
+]

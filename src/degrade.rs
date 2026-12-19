@@ -45,6 +45,18 @@ pub fn standard() -> Vec<Scenario> {
     ]
 }
 
+/// Close-up captures only (>= 5 px per module): a phone held near a print or screen.
+pub fn near() -> Vec<Scenario> {
+    use Op::*;
+    vec![
+        sc("clean-6px", vec![Scale { px: 6.0 }]),
+        sc("blur-5px", vec![Scale { px: 5.0 }, Blur { sigma: 1.0 }]),
+        sc("noise-jpeg", vec![Scale { px: 5.0 }, Noise { sigma: 0.05 }, Jpeg { quality: 60 }]),
+        sc("tilt", vec![Scale { px: 6.0 }, Perspective { amount: 0.15 }, Rotate { deg: 8.0 }]),
+        sc("light", vec![Scale { px: 6.0 }, Light { amount: 0.5 }, Exposure { gain: 0.8, offset: -0.05 }]),
+    ]
+}
+
 /// Harsher set for "survives anything" claims.
 pub fn harsh() -> Vec<Scenario> {
     use Op::*;

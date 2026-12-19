@@ -1,0 +1,191 @@
+[
+ {
+  "image": "astronaut",
+  "goal": "standard: zx>=0.85",
+  "visual": {
+   "binarity": 0.3190510869026184,
+   "changed_area": 0.3489055633544922,
+   "mean_delta_e": 12.346446990966797,
+   "module_contrast": 0.3598997890949249,
+   "p95_delta_e": 60.13558578491211,
+   "ssim": 0.41684457659721375
+  },
+  "rate": {
+   "zxing-cpp": 0.875,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "astronaut",
+  "goal": "standard: zx+rx all",
+  "visual": {
+   "binarity": 0.3532122075557709,
+   "changed_area": 0.3528738021850586,
+   "mean_delta_e": 13.587356567382812,
+   "module_contrast": 0.373113751411438,
+   "p95_delta_e": 69.68900299072266,
+   "ssim": 0.40428078174591064
+  },
+  "rate": {
+   "zxing-cpp": 0.875,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "astronaut",
+  "goal": "standard: wechat all",
+  "visual": {
+   "binarity": 0.3190510869026184,
+   "changed_area": 0.3489055633544922,
+   "mean_delta_e": 12.346446990966797,
+   "module_contrast": 0.3598997890949249,
+   "p95_delta_e": 60.13558578491211,
+   "ssim": 0.41684457659721375
+  },
+  "rate": {
+   "zxing-cpp": 0.875,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "coffee",
+  "goal": "standard: zx>=0.85",
+  "visual": {
+   "binarity": 0.39843064546585083,
+   "changed_area": 0.40021228790283203,
+   "mean_delta_e": 17.13602066040039,
+   "module_contrast": 0.37003618478775024,
+   "p95_delta_e": 75.50846099853516,
+   "ssim": 0.3152593970298767
+  },
+  "rate": {
+   "zxing-cpp": 0.75,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "coffee",
+  "goal": "standard: zx+rx all",
+  "visual": {
+   "binarity": 0.39843064546585083,
+   "changed_area": 0.40021228790283203,
+   "mean_delta_e": 17.13602066040039,
+   "module_contrast": 0.37003618478775024,
+   "p95_delta_e": 75.50846099853516,
+   "ssim": 0.3152593970298767
+  },
+  "rate": {
+   "zxing-cpp": 0.75,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "coffee",
+  "goal": "standard: wechat all",
+  "visual": {
+   "binarity": 0.39843064546585083,
+   "changed_area": 0.40021228790283203,
+   "mean_delta_e": 17.13602066040039,
+   "module_contrast": 0.37003618478775024,
+   "p95_delta_e": 75.50846099853516,
+   "ssim": 0.3152593970298767
+  },
+  "rate": {
+   "zxing-cpp": 0.75,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "image": "rocket",
+  "goal": "standard: zx>=0.85",
+  "visual": {
+   "binarity": 0.13112881779670715,
+   "changed_area": 0.2129436880350113,
+   "mean_delta_e": 8.07243537902832,
+   "module_contrast": 0.31414511799812317,
+   "p95_delta_e": 50.215457916259766,
+   "ssim": 0.4339883625507355
+  },
+  "rate": {
+   "zxing-cpp": 0.5,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.875
+  }
+ },
+ {
+  "image": "rocket",
+  "goal": "standard: zx+rx all",
+  "visual": {
+   "binarity": 0.13112881779670715,
+   "changed_area": 0.2129436880350113,
+   "mean_delta_e": 8.07243537902832,
+   "module_contrast": 0.31414511799812317,
+   "p95_delta_e": 50.215457916259766,
+   "ssim": 0.4339883625507355
+  },
+  "rate": {
+   "zxing-cpp": 0.5,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.875
+  }
+ },
+ {
+  "image": "rocket",
+  "goal": "standard: wechat all",
+  "visual": {
+   "binarity": 0.22364524006843567,
+   "changed_area": 0.41298186779022217,
+   "mean_delta_e": 13.291891098022461,
+   "module_contrast": 0.31522148847579956,
+   "p95_delta_e": 50.933528900146484,
+   "ssim": 0.17452089488506317
+  },
+  "rate": {
+   "zxing-cpp": 0.5,
+   "rxing": 0.75,
+   "rqrr": 0.0,
+   "zbar": 0.75,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ }
+]

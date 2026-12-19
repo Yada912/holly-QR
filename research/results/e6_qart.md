@@ -1,0 +1,49 @@
+### E6 · QArt: share of data modules that already match the picture
+
+| image | version | ECC | free bits | agree (QArt) |
+|---|---|---|---|---|
+| astronaut | 5 | L | 568 | 0.780 |
+| astronaut | 5 | M | 392 | 0.706 |
+| astronaut | 5 | H | 72 | 0.555 |
+| astronaut | 10 | L | 1888 | 0.849 |
+| astronaut | 10 | M | 1424 | 0.768 |
+| astronaut | 10 | H | 672 | 0.634 |
+| astronaut | 15 | L | 3880 | 0.872 |
+| astronaut | 15 | M | 3016 | 0.788 |
+| astronaut | 15 | H | 1480 | 0.652 |
+| astronaut | 20 | L | 6584 | 0.878 |
+| astronaut | 20 | M | 5048 | 0.798 |
+| astronaut | 20 | H | 2776 | 0.667 |
+| astronaut | 25 | L | 9904 | 0.893 |
+| astronaut | 25 | M | 7696 | 0.804 |
+| astronaut | 25 | H | 4000 | 0.661 |
+| camera | 5 | L | 568 | 0.769 |
+| camera | 5 | M | 392 | 0.681 |
+| camera | 5 | H | 72 | 0.569 |
+| camera | 10 | L | 1888 | 0.857 |
+| camera | 10 | M | 1424 | 0.766 |
+| camera | 10 | H | 672 | 0.631 |
+| camera | 15 | L | 3880 | 0.877 |
+| camera | 15 | M | 3016 | 0.785 |
+| camera | 15 | H | 1480 | 0.652 |
+| camera | 20 | L | 6584 | 0.879 |
+| camera | 20 | M | 5048 | 0.797 |
+| camera | 20 | H | 2776 | 0.666 |
+| camera | 25 | L | 9904 | 0.891 |
+| camera | 25 | M | 7696 | 0.804 |
+| camera | 25 | H | 4000 | 0.656 |
+| coffee | 5 | L | 568 | 0.770 |
+| coffee | 5 | M | 392 | 0.715 |
+| coffee | 5 | H | 72 | 0.553 |
+| coffee | 10 | L | 1888 | 0.852 |
+| coffee | 10 | M | 1424 | 0.771 |
+| coffee | 10 | H | 672 | 0.633 |
+| coffee | 15 | L | 3880 | 0.872 |
+| coffee | 15 | M | 3016 | 0.800 |
+| coffee | 15 | H | 1480 | 0.652 |
+| coffee | 20 | L | 6584 | 0.880 |
+| coffee | 20 | M | 5048 | 0.793 |
+| coffee | 20 | H | 2776 | 0.666 |
+| coffee | 25 | L | 9904 | 0.888 |
+| coffee | 25 | M | 7696 | 0.801 |
+| coffee | 25 | H | 4000 | 0.662 |

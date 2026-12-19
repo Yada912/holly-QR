@@ -14,7 +14,7 @@ fn tools() -> Value {
         "config": {"type": "object", "description": "Config patch (deep-merged)"},
         "out": {"type": "string", "description": "output path (.png or .svg)"},
         "svg": {"type": "boolean", "description": "also write an SVG next to the PNG"},
-        "scenarios": {"description": "'standard' | 'harsh' | 'clean' | list of {name, ops:[...]}"},
+        "scenarios": {"description": "'standard' | 'near' | 'harsh' | 'clean' | list of {name, ops:[...]}"},
         "return_image": {"type": "boolean", "description": "return the PNG inline"}
     });
     let mut gen = common.clone();

@@ -220,7 +220,9 @@ mod tests {
         let want: Vec<Option<bool>> = (0..n * n).map(|k| Some((k % n) < n / 2)).collect();
         let weight = vec![1.0f32; n * n];
         let (sym, st) = steer(&plan, &layout, 2, &want, &weight);
-        assert!(st.agree_fraction > 0.8, "{st:?}");
+        // every constrained module must match; the rest are a coin flip
+        let floor = st.constrained_modules as f64 / st.data_modules as f64;
+        assert!(st.agree_fraction >= floor + 0.15, "{st:?}");
         // message codewords untouched
         let cw = &sym.codewords[0];
         assert_eq!(&cw[..plan.fixed.min(cw.len())], &plan.data[..plan.fixed.min(cw.len())]);

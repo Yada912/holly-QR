@@ -245,7 +245,7 @@ def e9b():
     rows = [(f"{im}: {label}", r, (f"{o['visual']['mean_delta_e']:.2f}", f"{o['visual']['ssim']:.3f}", str(o['met_goal']))) for im, label, o, r in res]
     md = "### E9b · Optimiser under different goals (standard scenarios incl. 3-4 px/module far captures)\n\n" + table(rows, ["ΔE", "SSIM", "met"])
     for im, label, o, r in res:
-        shutil.copy(r["png"], os.path.join(FIG, f"e9b_{im}_{re.sub(r"[^A-Za-z0-9]+", "_", label).strip("_")}.png"))
+        shutil.copy(r["png"], os.path.join(FIG, f"e9b_{im}_{re.sub(r'[^A-Za-z0-9]+', '_', label).strip('_')}.png"))
     save("e9b_goals", md, [{"image": im, "goal": label, "visual": o["visual"], "rate": r["rate"]} for im, label, o, r in res])
 
 

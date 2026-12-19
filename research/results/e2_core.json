@@ -1,0 +1,1234 @@
+[
+ {
+  "label": "core 0.12 square",
+  "rate": {
+   "zxing-cpp": 0.25,
+   "rxing": 0.125,
+   "rqrr": 0.0,
+   "zbar": 0.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.25
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "tilt": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.3721770942211151,
+   "changed_area": 0.15533746778964996,
+   "mean_delta_e": 9.504684448242188,
+   "module_contrast": 0.4950140416622162,
+   "p95_delta_e": 78.54167175292969,
+   "ssim": 0.6750791668891907
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 7,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7463842975206612,
+    "agree_weighted": 0.831738605219678,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.20 square",
+  "rate": {
+   "zxing-cpp": 0.25,
+   "rxing": 0.25,
+   "rqrr": 0.0,
+   "zbar": 0.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.25
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "tilt": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.3721799850463867,
+   "changed_area": 0.1553143411874771,
+   "mean_delta_e": 9.510698318481445,
+   "module_contrast": 0.49841004610061646,
+   "p95_delta_e": 78.66852569580078,
+   "ssim": 0.6734797954559326
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7417355371900827,
+    "agree_weighted": 0.8336911844536962,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.25 square",
+  "rate": {
+   "zxing-cpp": 0.625,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.375,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.625
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.42244261503219604,
+   "changed_area": 0.21754825115203857,
+   "mean_delta_e": 12.63319206237793,
+   "module_contrast": 0.49841004610061646,
+   "p95_delta_e": 82.30380249023438,
+   "ssim": 0.5182028412818909
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7417355371900827,
+    "agree_weighted": 0.8336911844536962,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.33 square",
+  "rate": {
+   "zxing-cpp": 0.625,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.25,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.75
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.4260522127151489,
+   "changed_area": 0.21754825115203857,
+   "mean_delta_e": 12.763503074645996,
+   "module_contrast": 0.49841004610061646,
+   "p95_delta_e": 82.46171569824219,
+   "ssim": 0.5141782760620117
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7417355371900827,
+    "agree_weighted": 0.8336911844536962,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.40 square",
+  "rate": {
+   "zxing-cpp": 0.625,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.375,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.75
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.4262489080429077,
+   "changed_area": 0.2246025949716568,
+   "mean_delta_e": 12.887088775634766,
+   "module_contrast": 0.49834752082824707,
+   "p95_delta_e": 82.45829010009766,
+   "ssim": 0.50901198387146
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7541322314049587,
+    "agree_weighted": 0.8374974972258137,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.50 square",
+  "rate": {
+   "zxing-cpp": 1.0,
+   "rxing": 1.0,
+   "rqrr": 0.25,
+   "zbar": 0.875,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  },
+  "visual": {
+   "binarity": 0.5160176157951355,
+   "changed_area": 0.32084721326828003,
+   "mean_delta_e": 18.131309509277344,
+   "module_contrast": 0.4983479678630829,
+   "p95_delta_e": 83.91703796386719,
+   "ssim": 0.3279110789299011
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 6,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7629132231404959,
+    "agree_weighted": 0.8419907581373506,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.70 square",
+  "rate": {
+   "zxing-cpp": 1.0,
+   "rxing": 1.0,
+   "rqrr": 0.375,
+   "zbar": 1.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  },
+  "visual": {
+   "binarity": 0.6418795585632324,
+   "changed_area": 0.465378999710083,
+   "mean_delta_e": 25.666492462158203,
+   "module_contrast": 0.49898380041122437,
+   "p95_delta_e": 85.1376724243164,
+   "ssim": 0.24404160678386688
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 1,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7484504132231405,
+    "agree_weighted": 0.8411847251079055,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 1.00 square",
+  "rate": {
+   "zxing-cpp": 1.0,
+   "rxing": 1.0,
+   "rqrr": 0.5,
+   "zbar": 1.0,
+   "opencv": 0.375,
+   "opencv_aruco": 1.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": true,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": true,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": true,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": true,
+    "opencv_aruco": true,
+    "wechat": true
+   }
+  },
+  "visual": {
+   "binarity": 1.0,
+   "changed_area": 0.8799111247062683,
+   "mean_delta_e": 47.66937255859375,
+   "module_contrast": 0.498637318611145,
+   "p95_delta_e": 90.31356048583984,
+   "ssim": 0.23173750936985016
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 1,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7453512396694215,
+    "agree_weighted": 0.8426819702144595,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.25 circle",
+  "rate": {
+   "zxing-cpp": 0.25,
+   "rxing": 0.25,
+   "rqrr": 0.0,
+   "zbar": 0.0,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.25
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "tilt": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.37234196066856384,
+   "changed_area": 0.15815748274326324,
+   "mean_delta_e": 9.573502540588379,
+   "module_contrast": 0.49841004610061646,
+   "p95_delta_e": 78.66852569580078,
+   "ssim": 0.6696605086326599
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7417355371900827,
+    "agree_weighted": 0.8336911844536962,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.33 circle",
+  "rate": {
+   "zxing-cpp": 0.5,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.125,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.625
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "blur": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": false,
+    "rxing": false,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": false
+   }
+  },
+  "visual": {
+   "binarity": 0.40810832381248474,
+   "changed_area": 0.1982160210609436,
+   "mean_delta_e": 11.698230743408203,
+   "module_contrast": 0.49841004610061646,
+   "p95_delta_e": 81.78841400146484,
+   "ssim": 0.5475751161575317
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 4,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7417355371900827,
+    "agree_weighted": 0.8336911844536962,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ },
+ {
+  "label": "core 0.50 circle",
+  "rate": {
+   "zxing-cpp": 1.0,
+   "rxing": 1.0,
+   "rqrr": 0.25,
+   "zbar": 0.875,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  },
+  "rows": {
+   "original": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "clean-6px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "small-3px": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "blur": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "noise-jpeg": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "tilt": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "light": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": true,
+    "zbar": true,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   },
+   "combo": {
+    "zxing-cpp": true,
+    "rxing": true,
+    "rqrr": false,
+    "zbar": false,
+    "opencv": false,
+    "opencv_aruco": false,
+    "wechat": true
+   }
+  },
+  "visual": {
+   "binarity": 0.4959912598133087,
+   "changed_area": 0.3001440465450287,
+   "mean_delta_e": 16.98214340209961,
+   "module_contrast": 0.4983479678630829,
+   "p95_delta_e": 83.66498565673828,
+   "ssim": 0.3568379282951355
+  },
+  "symbol": {
+   "corrected_modules": 1936,
+   "ecc": "M",
+   "mask": 6,
+   "module_px": 12,
+   "modules": 49,
+   "qart": {
+    "agree_fraction": 0.7629132231404959,
+    "agree_weighted": 0.8419907581373506,
+    "constrained_modules": 936,
+    "data_modules": 1936,
+    "free_bits": 936
+   },
+   "quiet_zone": 4,
+   "sacrificed_codewords": 0,
+   "version": 8,
+   "width_px": 684
+  }
+ }
+]

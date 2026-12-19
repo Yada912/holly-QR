@@ -1,0 +1,62 @@
+[
+ {
+  "label": "overlay on white",
+  "rate": {
+   "zxing-cpp": 0.75,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 1.0
+  }
+ },
+ {
+  "label": "overlay on astronaut",
+  "rate": {
+   "zxing-cpp": 0.5,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.375,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.625
+  }
+ },
+ {
+  "label": "overlay on coffee",
+  "rate": {
+   "zxing-cpp": 0.625,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.5,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.75
+  }
+ },
+ {
+  "label": "overlay on camera",
+  "rate": {
+   "zxing-cpp": 0.625,
+   "rxing": 0.625,
+   "rqrr": 0.0,
+   "zbar": 0.625,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.75
+  }
+ },
+ {
+  "label": "overlay on hubble_deep_field",
+  "rate": {
+   "zxing-cpp": 0.75,
+   "rxing": 0.5,
+   "rqrr": 0.0,
+   "zbar": 0.25,
+   "opencv": 0.0,
+   "opencv_aruco": 0.0,
+   "wechat": 0.375
+  }
+ }
+]

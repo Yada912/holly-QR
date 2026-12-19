@@ -1,0 +1,39 @@
+name: build
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (this repo uses SHA-256 objects, which actions/checkout cannot fetch)
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q --depth 1 origin "${{ github.sha }}"
+          git checkout -q FETCH_HEAD
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --release
+  windows-exe:
+    # cross-compiled with MinGW: one static, portable holly-qr.exe (no DLLs besides Windows' own)
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (this repo uses SHA-256 objects, which actions/checkout cannot fetch)
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q --depth 1 origin "${{ github.sha }}"
+          git checkout -q FETCH_HEAD
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-gnu
+      - run: sudo apt-get update && sudo apt-get install -y mingw-w64
+      - run: cargo build --release --target x86_64-pc-windows-gnu
+        env:
+          CC_x86_64_pc_windows_gnu: x86_64-w64-mingw32-gcc-posix
+          CXX_x86_64_pc_windows_gnu: x86_64-w64-mingw32-g++-posix
+      - uses: actions/upload-artifact@v4
+        with:
+          name: holly-qr-windows-x64
+          path: target/x86_64-pc-windows-gnu/release/holly-qr.exe
